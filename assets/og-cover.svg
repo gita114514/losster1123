@@ -1,0 +1,42 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#070B16"/>
+  <circle cx="1015" cy="122" r="180" fill="#6EE7FF" fill-opacity="0.16"/>
+  <circle cx="180" cy="520" r="190" fill="#B289FF" fill-opacity="0.14"/>
+  <rect x="44" y="40" width="1112" height="550" rx="36" fill="url(#panel)" fill-opacity="0.14" stroke="rgba(255,255,255,0.16)"/>
+  <text x="90" y="180" fill="#6EE7FF" font-family="Inter, Arial, sans-serif" font-size="28" letter-spacing="8">GAMING CONTENT PORTFOLIO</text>
+  <text x="90" y="290" fill="#F5F7FF" font-family="Inter, Arial, sans-serif" font-size="86" font-weight="800">Ashow Fang</text>
+  <text x="90" y="362" fill="#A8B2CB" font-family="Inter, Arial, sans-serif" font-size="34">劇情整理、過場動畫、角色實測與 YouTube 精選作品</text>
+  <rect x="90" y="425" width="168" height="48" rx="24" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+  <text x="174" y="456" text-anchor="middle" fill="#F5F7FF" font-family="Inter, Arial, sans-serif" font-size="22">Story Edit</text>
+  <rect x="274" y="425" width="190" height="48" rx="24" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+  <text x="369" y="456" text-anchor="middle" fill="#F5F7FF" font-family="Inter, Arial, sans-serif" font-size="22">Cinematic Cut</text>
+  <rect x="480" y="425" width="154" height="48" rx="24" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+  <text x="557" y="456" text-anchor="middle" fill="#F5F7FF" font-family="Inter, Arial, sans-serif" font-size="22">Auto Test</text>
+  <circle cx="930" cy="310" r="118" fill="url(#avatarGlow)" fill-opacity="0.38"/>
+  <rect x="802" y="182" width="256" height="256" rx="40" fill="url(#avatarFrame)" fill-opacity="0.16" stroke="rgba(255,255,255,0.18)"/>
+  <circle cx="930" cy="284" r="54" fill="url(#face)"/>
+  <path d="M850 390C856.8 331.2 891.2 296 930 296C968.8 296 1003.2 331.2 1010 390" fill="url(#body)"/>
+  <path d="M884 288C884 263.699 903.699 244 928 244H944C968.301 244 988 263.699 988 288V295H884V288Z" fill="#121B32"/>
+  <defs>
+    <linearGradient id="panel" x1="110" y1="64" x2="1091" y2="568" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EE7FF"/>
+      <stop offset="1" stop-color="#B289FF"/>
+    </linearGradient>
+    <linearGradient id="avatarGlow" x1="858" y1="220" x2="1010" y2="404" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EE7FF"/>
+      <stop offset="1" stop-color="#B289FF"/>
+    </linearGradient>
+    <linearGradient id="avatarFrame" x1="824" y1="200" x2="1038" y2="424" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EE7FF"/>
+      <stop offset="1" stop-color="#8AA4FF"/>
+    </linearGradient>
+    <linearGradient id="face" x1="891" y1="241" x2="968" y2="324" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6D0C2"/>
+      <stop offset="1" stop-color="#DFAE9A"/>
+    </linearGradient>
+    <linearGradient id="body" x1="864" y1="311" x2="996" y2="396" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EE7FF"/>
+      <stop offset="1" stop-color="#8AA4FF"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,18 @@
+<svg width="800" height="520" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" rx="34" fill="#0A1120"/>
+  <circle cx="654" cy="390" r="112" fill="#6EE7FF" fill-opacity="0.15"/>
+  <rect x="28" y="28" width="744" height="464" rx="28" fill="url(#g1)" fill-opacity="0.16" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="110" y="176" width="580" height="162" rx="22" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="146" y="208" width="228" height="18" rx="9" fill="#6EE7FF" fill-opacity="0.9"/>
+  <rect x="146" y="246" width="366" height="18" rx="9" fill="#8AA4FF" fill-opacity="0.9"/>
+  <rect x="146" y="284" width="302" height="18" rx="9" fill="#B289FF" fill-opacity="0.9"/>
+  <text x="60" y="86" fill="#6EE7FF" font-family="Inter, Arial, sans-serif" font-size="22" letter-spacing="5">PRACTICAL TEST</text>
+  <text x="60" y="146" fill="#F5F7FF" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="800">實測資訊感</text>
+  <text x="60" y="188" fill="#A8B2CB" font-family="Inter, Arial, sans-serif" font-size="22">讓 Build、Auto 與玩法觀點更像有設計感的內容展示</text>
+  <defs>
+    <linearGradient id="g1" x1="58" y1="38" x2="735" y2="474" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B289FF"/>
+      <stop offset="1" stop-color="#6EE7FF"/>
+    </linearGradient>
+  </defs>
+</svg>

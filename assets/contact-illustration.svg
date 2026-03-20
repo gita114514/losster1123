@@ -1,0 +1,10 @@
+<svg width="900" height="700" viewBox="0 0 900 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="700" rx="42" fill="#0A0820"/>
+<circle cx="722" cy="138" r="128" fill="#61DAFF" fill-opacity="0.16"/>
+<circle cx="180" cy="586" r="154" fill="#9B6BFF" fill-opacity="0.16"/>
+<rect x="40" y="40" width="820" height="620" rx="32" fill="url(#g1)" fill-opacity="0.16" stroke="rgba(255,255,255,0.16)"/>
+<rect x="146" y="180" width="608" height="332" rx="26" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+<path d="M192 240L454 402L708 240" stroke="#F7F4FF" stroke-opacity="0.9" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="112" fill="#61DAFF" font-family="Inter, Arial" font-size="24" letter-spacing="5">CONTACT PORTAL</text>
+<defs><linearGradient id="g1" x1="72" y1="52" x2="824" y2="640" gradientUnits="userSpaceOnUse"><stop stop-color="#61DAFF"/><stop offset="1" stop-color="#9B6BFF"/></linearGradient></defs>
+</svg>

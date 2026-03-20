@@ -1,0 +1,21 @@
+<svg width="800" height="520" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" rx="34" fill="#0A1120"/>
+  <circle cx="636" cy="110" r="110" fill="#6EE7FF" fill-opacity="0.16"/>
+  <rect x="28" y="28" width="744" height="464" rx="28" fill="url(#g1)" fill-opacity="0.16" stroke="rgba(255,255,255,0.14)"/>
+  <path d="M94 392C146 294 236 220 356 186C441 162 541 169 639 228" stroke="url(#path1)" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="360" cy="186" r="19" fill="#F5F7FF"/>
+  <circle cx="639" cy="228" r="19" fill="#6EE7FF"/>
+  <text x="60" y="86" fill="#6EE7FF" font-family="Inter, Arial, sans-serif" font-size="22" letter-spacing="5">STORY ARC</text>
+  <text x="60" y="146" fill="#F5F7FF" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="800">劇情整理感</text>
+  <text x="60" y="188" fill="#A8B2CB" font-family="Inter, Arial, sans-serif" font-size="22">把長篇內容收束成可重播、可回顧的觀看曲線</text>
+  <defs>
+    <linearGradient id="g1" x1="58" y1="38" x2="735" y2="474" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EE7FF"/>
+      <stop offset="1" stop-color="#B289FF"/>
+    </linearGradient>
+    <linearGradient id="path1" x1="94" y1="392" x2="639" y2="228" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B289FF"/>
+      <stop offset="1" stop-color="#6EE7FF"/>
+    </linearGradient>
+  </defs>
+</svg>

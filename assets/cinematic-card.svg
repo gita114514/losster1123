@@ -1,0 +1,16 @@
+<svg width="800" height="520" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" rx="34" fill="#0A1120"/>
+  <circle cx="190" cy="420" r="120" fill="#B289FF" fill-opacity="0.16"/>
+  <rect x="28" y="28" width="744" height="464" rx="28" fill="url(#g1)" fill-opacity="0.16" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="118" y="126" width="564" height="268" rx="22" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+  <polygon points="366,212 366,308 458,260" fill="#F5F7FF"/>
+  <text x="60" y="86" fill="#6EE7FF" font-family="Inter, Arial, sans-serif" font-size="22" letter-spacing="5">CINEMATIC CUT</text>
+  <text x="60" y="146" fill="#F5F7FF" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="800">過場動畫感</text>
+  <text x="60" y="188" fill="#A8B2CB" font-family="Inter, Arial, sans-serif" font-size="22">讓高記憶點片段變成更像作品的觀看入口</text>
+  <defs>
+    <linearGradient id="g1" x1="58" y1="38" x2="735" y2="474" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EE7FF"/>
+      <stop offset="1" stop-color="#8AA4FF"/>
+    </linearGradient>
+  </defs>
+</svg>

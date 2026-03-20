@@ -1,0 +1,44 @@
+<svg width="1200" height="880" viewBox="0 0 1200 880" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="880" rx="48" fill="#0A0820"/>
+  <circle cx="960" cy="152" r="180" fill="#61DAFF" fill-opacity="0.18"/>
+  <circle cx="188" cy="730" r="220" fill="#9B6BFF" fill-opacity="0.18"/>
+  <rect x="38" y="38" width="1124" height="804" rx="36" fill="url(#g1)" fill-opacity="0.18" stroke="rgba(255,255,255,0.16)"/>
+  <path d="M703 177C773 177 835 202 883 246C943 302 982 385 982 480C982 576 943 658 885 713C836 760 772 785 703 785C630 785 565 758 515 709C458 654 422 572 422 480C422 386 460 304 520 248C569 203 633 177 703 177Z" fill="url(#g2)" fill-opacity="0.72"/>
+  <circle cx="706" cy="352" r="90" fill="url(#face)"/>
+  <path d="M574 704C586 563 639 450 706 450C773 450 826 563 838 704" fill="url(#body)"/>
+  <path d="M616 356C616 308.503 654.503 270 702 270H737C784.497 270 823 308.503 823 356V372H616V356Z" fill="#161434"/>
+  <path d="M647 390C647 369.013 664.013 352 685 352H744C764.987 352 782 369.013 782 390V401H647V390Z" fill="#211A48"/>
+  <g opacity="0.95">
+    <rect x="110" y="162" width="260" height="82" rx="24" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="142" y="205" fill="#61DAFF" font-family="Inter, Arial" font-size="22" letter-spacing="4">ARCHIVE</text>
+    <text x="142" y="232" fill="#F7F4FF" font-family="Inter, Arial" font-size="28" font-weight="800">主線整理</text>
+  </g>
+  <g opacity="0.95">
+    <rect x="136" y="278" width="280" height="82" rx="24" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="168" y="321" fill="#61DAFF" font-family="Inter, Arial" font-size="22" letter-spacing="4">CINEMATIC</text>
+    <text x="168" y="348" fill="#F7F4FF" font-family="Inter, Arial" font-size="28" font-weight="800">過場精華</text>
+  </g>
+  <g opacity="0.95">
+    <rect x="124" y="394" width="250" height="82" rx="24" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="156" y="437" fill="#61DAFF" font-family="Inter, Arial" font-size="22" letter-spacing="4">PRACTICAL</text>
+    <text x="156" y="464" fill="#F7F4FF" font-family="Inter, Arial" font-size="28" font-weight="800">角色實測</text>
+  </g>
+  <defs>
+    <linearGradient id="g1" x1="78" y1="62" x2="1072" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#61DAFF"/>
+      <stop offset="1" stop-color="#9B6BFF"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="503" y1="215" x2="900" y2="733" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#61DAFF"/>
+      <stop offset="1" stop-color="#9B6BFF"/>
+    </linearGradient>
+    <linearGradient id="face" x1="651" y1="287" x2="765" y2="408" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD6C8"/>
+      <stop offset="1" stop-color="#E1A694"/>
+    </linearGradient>
+    <linearGradient id="body" x1="602" y1="474" x2="815" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#61DAFF"/>
+      <stop offset="1" stop-color="#8A7CFF"/>
+    </linearGradient>
+  </defs>
+</svg>

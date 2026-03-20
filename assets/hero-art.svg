@@ -1,0 +1,47 @@
+<svg width="1200" height="960" viewBox="0 0 1200 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="960" rx="48" fill="#09101F"/>
+  <circle cx="970" cy="150" r="180" fill="#6EE7FF" fill-opacity="0.16"/>
+  <circle cx="210" cy="760" r="220" fill="#B289FF" fill-opacity="0.14"/>
+  <rect x="44" y="44" width="1112" height="872" rx="40" fill="url(#panel)" fill-opacity="0.18" stroke="rgba(255,255,255,0.16)"/>
+  <path d="M710 206C778 206 840 230 885 272C938 321 971 396 971 479C971 563 939 638 888 689C840 736 776 762 710 762C639 762 576 738 529 691C477 640 445 565 445 479C445 393 480 317 535 268C584 227 646 206 710 206Z" fill="url(#silhouetteGlow)" fill-opacity="0.62"/>
+  <circle cx="713" cy="390" r="92" fill="url(#face)"/>
+  <path d="M580 689C591 555 644 474 713 474C782 474 835 555 846 689" fill="url(#body)"/>
+  <path d="M618 396C618 347.951 656.951 309 705 309H741C789.049 309 828 347.951 828 396V411H618V396Z" fill="#151F3A"/>
+  <path d="M645 423C645 401.461 662.461 384 684 384H744C765.539 384 783 401.461 783 423V434H645V423Z" fill="#1C2745"/>
+  <g opacity="0.9">
+    <rect x="110" y="172" width="218" height="74" rx="22" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="142" y="216" fill="#F5F7FF" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">Story Edit</text>
+    <text x="142" y="239" fill="#A8B2CB" font-family="Inter, Arial, sans-serif" font-size="16">Main story / archive</text>
+  </g>
+  <g opacity="0.9">
+    <rect x="137" y="290" width="246" height="74" rx="22" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="169" y="334" fill="#F5F7FF" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">Cinematic Cut</text>
+    <text x="169" y="357" fill="#A8B2CB" font-family="Inter, Arial, sans-serif" font-size="16">Moments worth replaying</text>
+  </g>
+  <g opacity="0.9">
+    <rect x="123" y="408" width="226" height="74" rx="22" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="155" y="452" fill="#F5F7FF" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">Auto Test</text>
+    <text x="155" y="475" fill="#A8B2CB" font-family="Inter, Arial, sans-serif" font-size="16">Build / practical view</text>
+  </g>
+  <text x="96" y="754" fill="#6EE7FF" font-family="Inter, Arial, sans-serif" font-size="22" letter-spacing="7">ASHOW FANG</text>
+  <text x="96" y="818" fill="#F5F7FF" font-family="Inter, Arial, sans-serif" font-size="74" font-weight="800">Gaming Content Portfolio</text>
+  <text x="96" y="865" fill="#A8B2CB" font-family="Inter, Arial, sans-serif" font-size="24">Visual concept artwork generated as a stylized SVG asset for the site</text>
+  <defs>
+    <linearGradient id="panel" x1="90" y1="72" x2="1090" y2="886" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EE7FF"/>
+      <stop offset="1" stop-color="#B289FF"/>
+    </linearGradient>
+    <linearGradient id="silhouetteGlow" x1="538" y1="241" x2="923" y2="731" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EE7FF"/>
+      <stop offset="1" stop-color="#8AA4FF"/>
+    </linearGradient>
+    <linearGradient id="face" x1="657" y1="321" x2="772" y2="449" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6D0C2"/>
+      <stop offset="1" stop-color="#DDAA96"/>
+    </linearGradient>
+    <linearGradient id="body" x1="611" y1="505" x2="823" y2="691" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EE7FF"/>
+      <stop offset="1" stop-color="#8AA4FF"/>
+    </linearGradient>
+  </defs>
+</svg>
